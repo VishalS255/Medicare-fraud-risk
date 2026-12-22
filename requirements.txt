@@ -9,3 +9,4 @@ sqlalchemy
 pyodbc
 jupyter
 streamlit
+imbalanced-learn
